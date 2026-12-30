@@ -1,2 +1,57 @@
-# .github
-🔦 Lethal Company Best Cheats — unofficial cheat list for Lethal Company (2023) on Windows PC. Quota runs and terminal buys decide the day. Includes God Mode, Infinite Ammo and Unlimited Supplies with setup points and patch caveats.
+# 🔦 Lethal Company Best Cheats
+
+`🎮 Lethal Company` · `Best Cheats` · `Windows PC`
+
+[![Download](https://img.shields.io/static/v1?label=&message=DOWNLOAD&color=B96A45&style=for-the-badge)](https://cutl.lol/lethal_company_best_cheats)
+
+Cheats · Hotkeys · Version notes
+
+---
+
+## 🔥 Overview
+
+Quota runs and terminal buys decide the day. **Lethal Company Best Cheats** is an unofficial third-party cheat list for **Lethal Company** on Windows PC and collects the options players ask about most: God Mode, Infinite Ammo, and Unlimited Supplies. Not an official tool; no developer affiliation is claimed.
+
+## 📌 Status
+
+- **Tool type:** unofficial third-party, unverified
+- **Detection status:** not guaranteed, can change after a patch
+- **Before you start:** keep a save backup
+
+Entries target the current build; steps and limits follow the list. Nothing here is confirmed by the developer.
+
+## 🧩 Options In This List
+
+- 🔹 **God Mode** — damage is discarded.
+- 🔹 **Infinite Ammo** — magazines stay full.
+- 🔹 **Unlimited Supplies** — consumables stay stocked.
+- 🔹 **Instant Cooldown** — abilities reset at once.
+
+## ⚙️ Using The List
+
+1. Check the build number against the notes before launching anything.
+2. Start the game in windowed mode for the first run so overlays behave.
+3. Toggle only the options you need and rebind hotkeys that clash.
+
+## 📋 Notes & Limits
+
+- 🔹 Version and offsets change after every patch.
+- 🔹 Online modes may ignore local toggles entirely.
+- 🔹 Keep a backup of the save before the first run.
+
+---
+
+## 📋 Compatibility & Information
+
+- **Game:** Lethal Company
+- **Released:** 2023
+- **Genre:** Co-op
+- **Platform:** Windows PC (support unverified)
+- **Category:** Best Cheats / Cheat Concept
+- **Release status:** Unverified
+- **Developer affiliation:** Unofficial third-party project
+- **Download:** Unverified third-party file
+
+---
+
+*Lethal Company · Best Cheats · Windows PC — unofficial third-party page.*
